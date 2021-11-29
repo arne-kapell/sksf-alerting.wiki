@@ -1,5 +1,6 @@
 # API documentation
 Base: `/api/`
+
 Body format: JSON
 
 ## POST `/realtime-alarm`
