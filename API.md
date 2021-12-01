@@ -8,7 +8,6 @@ Body format: JSON
 ```
 alarm: {
   uid: 0,
-  datetime: "2021-11-28T12:59:43.866Z",
   risk: "medium",
   source: "",
   message: "",
