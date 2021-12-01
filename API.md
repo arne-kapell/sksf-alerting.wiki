@@ -7,15 +7,13 @@ Body format: JSON
 ### request body:
 ```
 alarm: {
-    uid: 0,
-    category: "ddos",
-    datetime: "2021-11-28T12:59:43.866Z",
-    risk: "medium",
-      source: {
-        uid: 0,
-        name: ""
-    }
-  }
+  uid: 0,
+  datetime: "2021-11-28T12:59:43.866Z",
+  risk: "medium",
+  source: "",
+  message: "",
+  checklistId: 0
+}
 ```
 ### response:
 ```
@@ -86,11 +84,7 @@ Authorization: Bearer {token}
     {
       uid: 0,
       risk: "high",
-      source: {
-        uid: 0,
-        name: "",
-        location: ""
-      },
+      source: "",
       message: "",
       checklistId: 0,
       datetime: "2021-11-28T13:11:00.442Z"
