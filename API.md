@@ -45,7 +45,8 @@ alarm: {
 ```
 {
   mail: "",
-  password: ""
+  password: "",
+  name: ""
 }
 ```
 ### response:
@@ -84,14 +85,15 @@ Authorization: Bearer {token}
   alarms: [
     {
       uid: 0,
-      category: "ddos",
-      datetime: "2021-11-28T13:11:00.442Z",
       risk: "high",
       source: {
         uid: 0,
         name: "",
         location: ""
-      }
+      },
+      message: "",
+      checklistId: 0,
+      datetime: "2021-11-28T13:11:00.442Z"
     }
   ]
 }
