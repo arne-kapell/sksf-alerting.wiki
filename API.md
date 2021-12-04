@@ -7,7 +7,7 @@ Body format: JSON
 ### request body:
 ```
 alarm: {
-  uid: 0                 // optional
+  uid: 0             // optional
   api: "",
   risk: "medium",
   source: "",
@@ -71,7 +71,7 @@ Authorization: Bearer {token}
 }
 ```
 
-## GET `/alarms`
+## GET `/alarms/:limit`
 ### header:
 ```
 Authorization: Bearer {token}
@@ -82,7 +82,8 @@ Authorization: Bearer {token}
   alarms: [
     {
       uid: 0,
-      risk: "high",
+      api: "",
+      risk: 0,
       source: "",
       message: "",
       checklistId: 0,
@@ -100,8 +101,96 @@ Authorization: Bearer {token}
   alarms: [
     {
       since: "just now",
-      risk: "high",
+      risk: 0,
       system: ""
+    }
+  ]
+}
+
+## GET `/checklist/:uid`
+### response:
+```
+{
+  uid: 0,
+  name: "",
+  source: "",
+  progress: 0,
+  actions: [
+    {
+      uid: 0,
+      content: ""
+    }
+  ]
+}
+
+## POST `/checklist`
+### request body:
+```
+{
+  name: "",
+  source: "",
+  actions: [
+    {
+      uid: 0,
+      content: ""
+    }
+  ]
+}
+```
+### response:
+```
+{
+  checklist: {
+    uid: 0,
+    name: "",
+    source: ",
+    progress: 0,
+    actions: [
+      {
+        uid: 0,
+        content: ""
+      }
+    ]
+  }
+  error: ""
+}
+
+## PUT `/checklist/:uid`
+### request body:
+```
+{
+  name: "",
+  source: "",
+  progress: 0
+}
+```
+### response:
+```
+{
+  checklist: {
+    uid: 0,
+    name: "",
+    source: ",
+    progress: 0
+  }
+  error: ""
+}
+
+## DELETE `/checklist/:uid`
+### response:
+```
+{
+  error: ""
+}
+
+## GET `/actions/:limit`
+### response:
+```
+{
+  actions: [
+    {
+      uid: 0,
+      content: ""
     }
   ]
 }
