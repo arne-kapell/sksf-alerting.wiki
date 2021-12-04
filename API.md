@@ -7,11 +7,11 @@ Body format: JSON
 ### request body:
 ```
 alarm: {
-  uid: 0,
+  uid: 0                 // optional
+  api: "",
   risk: "medium",
   source: "",
-  message: "",
-  checklistId: 0
+  message: ""
 }
 ```
 ### response:
