@@ -122,6 +122,7 @@ Authorization: Bearer {token}
     }
   ]
 }
+```
 
 ## POST `/checklist`
 ### request body:
@@ -154,6 +155,7 @@ Authorization: Bearer {token}
   }
   error: ""
 }
+```
 
 ## PUT `/checklist/:uid`
 ### request body:
@@ -176,12 +178,14 @@ Authorization: Bearer {token}
   error: ""
 }
 ```
+
 ## DELETE `/checklist/:uid`
 ### response:
 ```
 {
   error: ""
 }
+```
 
 ## GET `/actions/:limit`
 ### response:
