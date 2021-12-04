@@ -106,6 +106,7 @@ Authorization: Bearer {token}
     }
   ]
 }
+```
 
 ## GET `/checklist/:uid`
 ### response:
