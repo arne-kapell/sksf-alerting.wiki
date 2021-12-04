@@ -9,7 +9,7 @@ Body format: JSON
 alarm: {
   uid: 0             // optional
   api: "",
-  risk: "medium",
+  risk: 0,
   source: "",
   message: ""
 }
