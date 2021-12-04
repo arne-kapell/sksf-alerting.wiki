@@ -175,7 +175,7 @@ Authorization: Bearer {token}
   }
   error: ""
 }
-
+```
 ## DELETE `/checklist/:uid`
 ### response:
 ```
