@@ -43,7 +43,8 @@ alarm: {
 {
   mail: "",
   password: "",
-  name: ""
+  name: "",
+  privileged: false
 }
 ```
 ### response:
@@ -142,6 +143,7 @@ Authorization: Bearer {token}
 ### response:
 ```
 {
+  success: true,
   checklist: {
     uid: 0,
     name: "",
@@ -170,6 +172,7 @@ Authorization: Bearer {token}
 ### response:
 ```
 {
+  success: true,
   checklist: {
     uid: 0,
     name: "",
@@ -184,7 +187,7 @@ Authorization: Bearer {token}
 ### response:
 ```
 {
-  error: ""
+  success: true
 }
 ```
 
