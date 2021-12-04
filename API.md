@@ -50,8 +50,7 @@ alarm: {
 ### response:
 ```
 {
-  token: "",
-  error: ""
+  success: true
 }
 ```
 
