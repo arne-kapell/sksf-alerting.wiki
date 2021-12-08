@@ -17,7 +17,9 @@ alarm: {
 ### response:
 ```
 {
-  success: true
+  success: true,
+  uid: 0,
+  checklistId: 0
 }
 ```
 
@@ -26,13 +28,16 @@ alarm: {
 ```
 {
   mail: "",
-  password: ""
+  password: "",
+
+  error: ""
 }
 ```
 ### response:
 ```
 {
   token: "",
+
   error: ""
 }
 ```
@@ -50,7 +55,9 @@ alarm: {
 ### response:
 ```
 {
-  success: true
+  success: true,
+
+  error: ""
 }
 ```
 
@@ -67,7 +74,9 @@ Authorization: Bearer {token}
     name: "",
     mail: "",
     privileged: false
-  }
+  },
+
+  error: ""
 }
 ```
 
@@ -89,7 +98,9 @@ Authorization: Bearer {token}
       checklistId: 0,
       datetime: "2021-11-28T13:11:00.442Z"
     }
-  ]
+  ],
+
+  error: ""
 }
 ```
 
@@ -121,7 +132,9 @@ Authorization: Bearer {token}
       uid: 0,
       content: ""
     }
-  ]
+  ],
+
+  error: ""
 }
 ```
 
@@ -187,6 +200,41 @@ Authorization: Bearer {token}
 ```
 {
   success: true
+}
+```
+
+## GET `/actions/:limit`
+### response:
+```
+{
+  actions: [
+    {
+      uid: 0,
+      content: ""
+    }
+  ]
+}
+```
+
+## GET`/checklists`
+### response:
+```
+{
+  checklists: [
+    {
+      uid: 0,
+      name: "",
+      source: "",
+      actions: [
+        {
+          uid: 0,
+          name: "",
+          function: "",
+          info: ""
+        }
+      ]
+    }
+  ]
 }
 ```
 
